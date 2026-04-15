@@ -5,12 +5,13 @@ public class Atividade4 {
 
         IO.println("Digite um número: ");
         int num = scanner.nextInt();
-        int resultado = 0;
+        int soma = 0;
         int contador = 1;
         while (contador <= num) {
-            IO.println(contador);
-            resultado = resultado + contador;
+
+          soma += contador ;
             contador++;
+            IO.println(num + soma );
         }
     }
 }
